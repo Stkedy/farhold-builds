@@ -1,11 +1,11 @@
 {
- "build": 4,
+ "build": 5,
  "notes": [
-  "Colonies grow in stages: Outpost, Settlement, Stronghold. You decide when.",
-  "Foundries smelt alloys and Arms Factories turn them into munitions. Loaded guns hit 70% harder.",
-  "New building: Mortar Pit.",
-  "Planets are secured by repelling a final assault from two sides.",
-  "Draw raids in early for extra ship supplies."
+  "Raiders now attack from camps on the map. Scout them, destroy them, end the raids.",
+  "Secure a planet by breaking the final assault and destroying every camp.",
+  "Troopers earn ranks. Promoted ones become a Medic, Marksman, Machine Gunner or Sapper.",
+  "Heavy armor from alloys. Veterans join your next landing.",
+  "Settlers run from raids sooner and stay away from gun nests."
  ],
  "files": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.05fb8b954582.zip",
-   "sha256": "05fb8b954582aa4929de90f930ff2885ef4f3ba59c94f514fe13bcb751cc9683",
-   "size": 1171127
+   "url": "files/Farhold.pck.69bafbdff97d.zip",
+   "sha256": "69bafbdff97d21041c5440af420311330ae18562600f1aecdba8050d4a1198c6",
+   "size": 1224882
   }
  ]
 }
