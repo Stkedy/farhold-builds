@@ -1,6 +1,6 @@
 # Farhold for Windows
 
-A colony sim about a mothership, a drop squad and settlements that grow on their own. Early development build.
+A colony sim about a mothership, a drop squad and settlements that grow on their own. Version 1.0, still being tested.
 
 1. Download [Farhold-windows.zip](https://github.com/Stkedy/farhold-builds/raw/main/Farhold-windows.zip).
 2. Unzip it to a normal folder, such as Documents. Keep `Farhold.exe` and `Farhold.pck` together.

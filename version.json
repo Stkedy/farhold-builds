@@ -1,11 +1,12 @@
 {
- "build": 5,
+ "build": 6,
  "notes": [
-  "Raiders now attack from camps on the map. Scout them, destroy them, end the raids.",
-  "Secure a planet by breaking the final assault and destroying every camp.",
-  "Troopers earn ranks. Promoted ones become a Medic, Marksman, Machine Gunner or Sapper.",
-  "Heavy armor from alloys. Veterans join your next landing.",
-  "Settlers run from raids sooner and stay away from gun nests."
+  "Version 1.0. Three planets, a real ending and a title screen.",
+  "Maps are four times larger. Scout them, build Field Posts on rich ore, escort the trucks.",
+  "Settlers have names, needs and moods. Canteens and Infirmaries look after them.",
+  "Each planet has its own weather, strength and goal.",
+  "Go aboard the ship, pick your crates and troopers before a landing, light the beacon at the end.",
+  "New music and sounds, settings, controls and short tips for the first hour."
  ],
  "files": [
   {
@@ -16,9 +17,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.69bafbdff97d.zip",
-   "sha256": "69bafbdff97d21041c5440af420311330ae18562600f1aecdba8050d4a1198c6",
-   "size": 1224882
+   "url": "files/Farhold.pck.1bab44b84991.zip",
+   "sha256": "1bab44b84991ab4527ae3fd4520cdaac12d6aebd94b667373dc857789d2ea531",
+   "size": 6621212
   }
  ]
 }
