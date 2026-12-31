@@ -1,12 +1,11 @@
 {
- "build": 6,
+ "build": 7,
  "notes": [
-  "Version 1.0. Three planets, a real ending and a title screen.",
-  "Maps are four times larger. Scout them, build Field Posts on rich ore, escort the trucks.",
-  "Settlers have names, needs and moods. Canteens and Infirmaries look after them.",
-  "Each planet has its own weather, strength and goal.",
-  "Go aboard the ship, pick your crates and troopers before a landing, light the beacon at the end.",
-  "New music and sounds, settings, controls and short tips for the first hour."
+  "Pick how dangerous the campaign is: Calm, Standard or Hard. Change it at any time in Settings.",
+  "Every key can be changed in Controls. Number keys now work on every keyboard layout.",
+  "Ship upgrades cost more at higher levels, so supplies matter until the end.",
+  "Settlers run to the Command Center during raids. Trucks keep right and pass gates cleanly.",
+  "Panels no longer cover each other."
  ],
  "files": [
   {
@@ -17,9 +16,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.1bab44b84991.zip",
-   "sha256": "1bab44b84991ab4527ae3fd4520cdaac12d6aebd94b667373dc857789d2ea531",
-   "size": 6621212
+   "url": "files/Farhold.pck.016f77c0f92d.zip",
+   "sha256": "016f77c0f92d9496554cae9b9e89788beaf4bc7948bf1afe9af3219c08513fef",
+   "size": 6628158
   }
  ]
 }
