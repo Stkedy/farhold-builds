@@ -1,0 +1,22 @@
+{
+ "build": 2,
+ "notes": [
+  "New black steel interface that leaves more room for the map",
+  "Rebuilt mothership and planets",
+  "Updates install from inside the game"
+ ],
+ "files": [
+  {
+   "name": "Farhold.exe",
+   "url": "files/Farhold.exe.582330ed96d4.zip",
+   "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+   "size": 37345235
+  },
+  {
+   "name": "Farhold.pck",
+   "url": "files/Farhold.pck.f44086b25099.zip",
+   "sha256": "f44086b25099a8902d0be0388f6f94f6040da839e3a7dfc0eacd72911a7b7059",
+   "size": 1040530
+  }
+ ]
+}
