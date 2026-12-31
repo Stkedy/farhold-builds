@@ -1,9 +1,11 @@
 {
- "build": 2,
+ "build": 3,
  "notes": [
-  "New black steel interface that leaves more room for the map",
-  "Rebuilt mothership and planets",
-  "Updates install from inside the game"
+  "Troopers carry crates, weld and hammer, and each keeps their own spot.",
+  "People no longer get stuck in each other or behind parked trucks.",
+  "Troopers can mine: right-click a deposit.",
+  "Rotate buildings with R.",
+  "The Command Center looks like a command post."
  ],
  "files": [
   {
@@ -14,9 +16,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.f44086b25099.zip",
-   "sha256": "f44086b25099a8902d0be0388f6f94f6040da839e3a7dfc0eacd72911a7b7059",
-   "size": 1040530
+   "url": "files/Farhold.pck.53cf1695973c.zip",
+   "sha256": "53cf1695973cb60dcc30ec5524015faf87e75b1f1f6e29ae40af42fea5ff596a",
+   "size": 1047653
   }
  ]
 }
