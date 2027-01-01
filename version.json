@@ -1,12 +1,12 @@
 {
- "build": 11,
+ "build": 12,
  "notes": [
-  "Raiders fight back: they rebuild outposts, dig in and shell your colony with siege mortars",
-  "The stronghold defends itself in stages, with an elite guard and a last transport",
-  "New look: landmarks on every planet, worn roads, weathered rocks, brighter nights and new planets in orbit",
-  "New animations: tower cranes, burning ruins, crate by crate loading, victory fireworks",
-  "Advance and fight (J), stop (H) and undo (Ctrl+Z). Larger text on small screens",
-  "Planets take about an hour now. The Beacon costs 5200 supplies"
+  "New raider operations: escort survivors from an escape pod, disarm sabotage charges, hunt an officer",
+  "Mission Bay on the ship: fit a Rescue Shuttle, a Recon Satellite or Turret Drops for 400 supplies",
+  "Clearer first hour: one next step at a time, and scouting squads pull back from a camp they find",
+  "New sounds for cranes, mortars, collapses, trucks and more. Map sounds follow distance",
+  "Settlers look different from each other, sit down to eat, talk and sweep. Roads fade into the wild",
+  "Hard is now truly hard"
  ],
  "files": [
   {
@@ -17,9 +17,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.e95fbb0f2750.zip",
-   "sha256": "e95fbb0f2750413eb7e10d47971f61a018d6f7882572e3b1170f1cee5cd1505b",
-   "size": 6784859
+   "url": "files/Farhold.pck.088ba7aad383.zip",
+   "sha256": "088ba7aad383f3698be18828fc22c2804fcfac4df1ea97df827f782daec6774d",
+   "size": 7325547
   }
  ]
 }
