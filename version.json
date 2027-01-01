@@ -1,12 +1,12 @@
 {
- "build": 10,
+ "build": 11,
  "notes": [
-  "New: the Combat Walker. Buy this war machine with ship supplies and lead assaults with it",
-  "New: raider supply convoys. Ambush them for ship supplies, or face a larger raid",
-  "Raids now answer to how well you defend, and raiders remember you on the next planet",
-  "The colony covers distant drills with turrets and avoids rebuilding where it keeps losing buildings",
-  "The Beacon now costs 3600 supplies",
-  "Cleaner shots, hit flashes and promotion effects"
+  "Raiders fight back: they rebuild outposts, dig in and shell your colony with siege mortars",
+  "The stronghold defends itself in stages, with an elite guard and a last transport",
+  "New look: landmarks on every planet, worn roads, weathered rocks, brighter nights and new planets in orbit",
+  "New animations: tower cranes, burning ruins, crate by crate loading, victory fireworks",
+  "Advance and fight (J), stop (H) and undo (Ctrl+Z). Larger text on small screens",
+  "Planets take about an hour now. The Beacon costs 5200 supplies"
  ],
  "files": [
   {
@@ -17,9 +17,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.b53405a1312e.zip",
-   "sha256": "b53405a1312ee4f3ec72cac7b8c7a75015323fef26214ac499dd755162fc905e",
-   "size": 6736663
+   "url": "files/Farhold.pck.e95fbb0f2750.zip",
+   "sha256": "e95fbb0f2750413eb7e10d47971f61a018d6f7882572e3b1170f1cee5cd1505b",
+   "size": 6784859
   }
  ]
 }
