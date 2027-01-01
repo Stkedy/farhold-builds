@@ -1,11 +1,11 @@
 {
- "build": 7,
+ "build": 8,
  "notes": [
-  "Pick how dangerous the campaign is: Calm, Standard or Hard. Change it at any time in Settings.",
-  "Every key can be changed in Controls. Number keys now work on every keyboard layout.",
-  "Ship upgrades cost more at higher levels, so supplies matter until the end.",
-  "Settlers run to the Command Center during raids. Trucks keep right and pass gates cleanly.",
-  "Panels no longer cover each other."
+  "Livelier animations: people idle, recoil and flinch, buildings smoke and burn, shuttles fire their engines",
+  "New controls: screen edge scrolling, drag to move the camera, walls drawn as a line with the price shown, F1 to F3 to build, Backspace jumps to the last alert, box dismantling",
+  "Raids follow different plans: wreckers, sieges and attacks from two sides",
+  "Ship supplies can rush orbital support",
+  "Softer lights by day, windows and lamps that light the ground at night"
  ],
  "files": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.016f77c0f92d.zip",
-   "sha256": "016f77c0f92d9496554cae9b9e89788beaf4bc7948bf1afe9af3219c08513fef",
-   "size": 6628158
+   "url": "files/Farhold.pck.aba2b9beed52.zip",
+   "sha256": "aba2b9beed52b889934650aa20246d10d3e22ab3b4df82745aa58ec3b38cecb5",
+   "size": 6675246
   }
  ]
 }
