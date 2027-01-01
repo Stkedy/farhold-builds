@@ -1,11 +1,12 @@
 {
- "build": 8,
+ "build": 9,
  "notes": [
-  "Livelier animations: people idle, recoil and flinch, buildings smoke and burn, shuttles fire their engines",
-  "New controls: screen edge scrolling, drag to move the camera, walls drawn as a line with the price shown, F1 to F3 to build, Backspace jumps to the last alert, box dismantling",
-  "Raids follow different plans: wreckers, sieges and attacks from two sides",
-  "Ship supplies can rush orbital support",
-  "Softer lights by day, windows and lamps that light the ground at night"
+  "New Machine Works: turns alloys into machine parts for the Stronghold and Mk III upgrades",
+  "New enemy: the Raider Sniper. A red beam shows who they are aiming at",
+  "Fallen camp guards are only partly replaced, so every attack on a camp counts",
+  "Settlers walk out of the shuttle after it lands",
+  "Trucks unload on their own side of the Command Center",
+  "The Beacon now costs 2400 supplies. Shorter resource bar for small windows"
  ],
  "files": [
   {
@@ -16,9 +17,9 @@
   },
   {
    "name": "Farhold.pck",
-   "url": "files/Farhold.pck.aba2b9beed52.zip",
-   "sha256": "aba2b9beed52b889934650aa20246d10d3e22ab3b4df82745aa58ec3b38cecb5",
-   "size": 6675246
+   "url": "files/Farhold.pck.1c2beb10a750.zip",
+   "sha256": "1c2beb10a750d79a29609f751c70915eb1ecfb66d32c27e029e1343ccfec9008",
+   "size": 6710597
   }
  ]
 }
